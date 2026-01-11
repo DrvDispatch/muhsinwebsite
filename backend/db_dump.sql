@@ -2,7 +2,6 @@
 -- PostgreSQL database dump
 --
 
-\restrict nopl651bngqPN29CVZpulL8mSbFfqspdRmQHZ9BD8xgQP3gxtiat5HScL7D6Rtr
 
 -- Dumped from database version 16.11
 -- Dumped by pg_dump version 16.11
